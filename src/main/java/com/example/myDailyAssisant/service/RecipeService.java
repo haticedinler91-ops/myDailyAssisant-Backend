@@ -58,7 +58,7 @@ public class RecipeService {
         }
 
 
-
+        //prompt iyileştiriliecek.
         String prompt = """
         Sen Türk mutfağını bilen bir yemek asistanısın.
 
